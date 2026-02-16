@@ -157,4 +157,12 @@ int main() {
 }
 
 ```
-# 
+## Linear Search, Binary Search, Randomized Search Algorithm Comparison
+### Linear Search, Time Complexity O(N), Does Not Require Sorted Data, Worst Case N
+### Binary Search, Time Complexity O(log N), Requires Sorted Data, Worst Case log N
+### Randomized Search, Time Complexity O(N), Does Not Require Sorted Data, Worst Case N
+---
+- Linear search is simple and work on any dataset but scales poorly.
+- Binary search is extremely efficent for large sorted datasets.
+- Randomized search does not improve asymptotic performance over linear search but may be useful in probolistic contexts
+## Binary Searach is significantly more efficent for large sorted datasets, requiring at more about 17 comparisons for 100,000 elements, commpared to up to 100,000 comparisons for linear or randomized search. 
